@@ -1,0 +1,21 @@
+# Node / TypeScript
+node_modules/
+npm-debug.log*
+pnpm-lock.yaml
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+~$*.docx
+*.tmp
+
+# Generated Word binaries (reproducible via manuscript/build_vn_v6.py)
+manuscript/*.docx
+

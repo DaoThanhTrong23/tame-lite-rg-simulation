@@ -1,0 +1,952 @@
+{
+  "elapsedSec": 12.9,
+  "independentCalibByAlpha": {
+    "0": {
+      "k0": 260,
+      "tauSec": 5,
+      "score": 160.2549
+    },
+    "0.05": {
+      "k0": 260,
+      "tauSec": 5,
+      "score": 160.3848
+    },
+    "0.1": {
+      "k0": 260,
+      "tauSec": 5,
+      "score": 160.5503
+    },
+    "0.2": {
+      "k0": 260,
+      "tauSec": 5,
+      "score": 160.9859
+    },
+    "0.4": {
+      "k0": 260,
+      "tauSec": 5,
+      "score": 162.2592
+    }
+  },
+  "sweep": {
+    "informative": {
+      "0": {
+        "rmseAvg": {
+          "mean": 154.8885,
+          "sd": 3.2661,
+          "ci95Low": 153.9601,
+          "ci95High": 155.8169
+        },
+        "rmse4Skills": {
+          "mean": 223.3446,
+          "sd": 2.6299,
+          "ci95Low": 222.597,
+          "ci95High": 224.0921
+        },
+        "biasAvg": {
+          "mean": -10.9154,
+          "sd": 4.093,
+          "ci95Low": -12.0789,
+          "ci95High": -9.7519
+        },
+        "dAvgVsA0": {
+          "mean": 0,
+          "sd": 0,
+          "ci95Low": 0,
+          "ci95High": 0,
+          "tStat": 0,
+          "pValueRaw": 1,
+          "relPct": 0
+        },
+        "d4SkVsA0": {
+          "mean": 0,
+          "sd": 0,
+          "ci95Low": 0,
+          "ci95High": 0,
+          "tStat": 0,
+          "pValueRaw": 1,
+          "relPct": 0
+        }
+      },
+      "1": {
+        "rmseAvg": {
+          "mean": 154.6175,
+          "sd": 3.2625,
+          "ci95Low": 153.6901,
+          "ci95High": 155.5448
+        },
+        "rmse4Skills": {
+          "mean": 223.12,
+          "sd": 2.6332,
+          "ci95Low": 222.3715,
+          "ci95High": 223.8685
+        },
+        "biasAvg": {
+          "mean": -10.6588,
+          "sd": 4.0904,
+          "ci95Low": -11.8215,
+          "ci95High": -9.4961
+        },
+        "dAvgVsA0": {
+          "mean": -0.2711,
+          "sd": 0.1226,
+          "ci95Low": -0.3059,
+          "ci95High": -0.2362,
+          "tStat": -15.636,
+          "pValueRaw": 0,
+          "relPct": -0.175
+        },
+        "d4SkVsA0": {
+          "mean": -0.2246,
+          "sd": 0.104,
+          "ci95Low": -0.2542,
+          "ci95High": -0.1951,
+          "tStat": -15.271,
+          "pValueRaw": 0,
+          "relPct": -0.101
+        }
+      },
+      "0.05": {
+        "rmseAvg": {
+          "mean": 154.8737,
+          "sd": 3.2657,
+          "ci95Low": 153.9454,
+          "ci95High": 155.802
+        },
+        "rmse4Skills": {
+          "mean": 223.3307,
+          "sd": 2.6299,
+          "ci95Low": 222.5832,
+          "ci95High": 224.0783
+        },
+        "biasAvg": {
+          "mean": -10.9024,
+          "sd": 4.0929,
+          "ci95Low": -12.0658,
+          "ci95High": -9.739
+        },
+        "dAvgVsA0": {
+          "mean": -0.0148,
+          "sd": 0.0067,
+          "ci95Low": -0.0167,
+          "ci95High": -0.0129,
+          "tStat": -15.62,
+          "pValueRaw": 0,
+          "relPct": -0.01
+        },
+        "d4SkVsA0": {
+          "mean": -0.0138,
+          "sd": 0.0061,
+          "ci95Low": -0.0156,
+          "ci95High": -0.0121,
+          "tStat": -15.997,
+          "pValueRaw": 0,
+          "relPct": -0.006
+        }
+      },
+      "0.1": {
+        "rmseAvg": {
+          "mean": 154.859,
+          "sd": 3.2654,
+          "ci95Low": 153.9308,
+          "ci95High": 155.7872
+        },
+        "rmse4Skills": {
+          "mean": 223.3172,
+          "sd": 2.6299,
+          "ci95Low": 222.5696,
+          "ci95High": 224.0648
+        },
+        "biasAvg": {
+          "mean": -10.8894,
+          "sd": 4.0928,
+          "ci95Low": -12.0528,
+          "ci95High": -9.726
+        },
+        "dAvgVsA0": {
+          "mean": -0.0295,
+          "sd": 0.0133,
+          "ci95Low": -0.0332,
+          "ci95High": -0.0257,
+          "tStat": -15.684,
+          "pValueRaw": 0,
+          "relPct": -0.019
+        },
+        "d4SkVsA0": {
+          "mean": -0.0274,
+          "sd": 0.012,
+          "ci95Low": -0.0308,
+          "ci95High": -0.024,
+          "tStat": -16.146,
+          "pValueRaw": 0,
+          "relPct": -0.012
+        }
+      },
+      "0.2": {
+        "rmseAvg": {
+          "mean": 154.8301,
+          "sd": 3.2648,
+          "ci95Low": 153.9021,
+          "ci95High": 155.7582
+        },
+        "rmse4Skills": {
+          "mean": 223.2909,
+          "sd": 2.63,
+          "ci95Low": 222.5433,
+          "ci95High": 224.0385
+        },
+        "biasAvg": {
+          "mean": -10.8635,
+          "sd": 4.0925,
+          "ci95Low": -12.0268,
+          "ci95High": -9.7002
+        },
+        "dAvgVsA0": {
+          "mean": -0.0584,
+          "sd": 0.0263,
+          "ci95Low": -0.0659,
+          "ci95High": -0.0509,
+          "tStat": -15.702,
+          "pValueRaw": 0,
+          "relPct": -0.038
+        },
+        "d4SkVsA0": {
+          "mean": -0.0536,
+          "sd": 0.0236,
+          "ci95Low": -0.0603,
+          "ci95High": -0.0469,
+          "tStat": -16.06,
+          "pValueRaw": 0,
+          "relPct": -0.024
+        }
+      },
+      "0.4": {
+        "rmseAvg": {
+          "mean": 154.7739,
+          "sd": 3.2638,
+          "ci95Low": 153.8461,
+          "ci95High": 155.7016
+        },
+        "rmse4Skills": {
+          "mean": 223.2418,
+          "sd": 2.6305,
+          "ci95Low": 222.494,
+          "ci95High": 223.9895
+        },
+        "biasAvg": {
+          "mean": -10.8118,
+          "sd": 4.0919,
+          "ci95Low": -11.975,
+          "ci95High": -9.6487
+        },
+        "dAvgVsA0": {
+          "mean": -0.1146,
+          "sd": 0.0516,
+          "ci95Low": -0.1293,
+          "ci95High": -0.1,
+          "tStat": -15.704,
+          "pValueRaw": 0,
+          "relPct": -0.074
+        },
+        "d4SkVsA0": {
+          "mean": -0.1028,
+          "sd": 0.0456,
+          "ci95Low": -0.1158,
+          "ci95High": -0.0898,
+          "tStat": -15.941,
+          "pValueRaw": 0,
+          "relPct": -0.046
+        }
+      }
+    },
+    "rapid_guessing_20": {
+      "0": {
+        "rmseAvg": {
+          "mean": 167.5664,
+          "sd": 4.1635,
+          "ci95Low": 166.3829,
+          "ci95High": 168.75
+        },
+        "rmse4Skills": {
+          "mean": 228.1266,
+          "sd": 3.2812,
+          "ci95Low": 227.1939,
+          "ci95High": 229.0593
+        },
+        "biasAvg": {
+          "mean": -14.2192,
+          "sd": 4.8324,
+          "ci95Low": -15.5928,
+          "ci95High": -12.8455
+        },
+        "dAvgVsA0": {
+          "mean": 0,
+          "sd": 0,
+          "ci95Low": 0,
+          "ci95High": 0,
+          "tStat": 0,
+          "pValueRaw": 1,
+          "relPct": 0
+        },
+        "d4SkVsA0": {
+          "mean": 0,
+          "sd": 0,
+          "ci95Low": 0,
+          "ci95High": 0,
+          "tStat": 0,
+          "pValueRaw": 1,
+          "relPct": 0
+        }
+      },
+      "1": {
+        "rmseAvg": {
+          "mean": 185.3283,
+          "sd": 4.5171,
+          "ci95Low": 184.0442,
+          "ci95High": 186.6123
+        },
+        "rmse4Skills": {
+          "mean": 254.2787,
+          "sd": 3.3018,
+          "ci95Low": 253.3401,
+          "ci95High": 255.2172
+        },
+        "biasAvg": {
+          "mean": -59.2332,
+          "sd": 5.2196,
+          "ci95Low": -60.7169,
+          "ci95High": -57.7495
+        },
+        "dAvgVsA0": {
+          "mean": 17.7618,
+          "sd": 2.2238,
+          "ci95Low": 17.1297,
+          "ci95High": 18.3939,
+          "tStat": 56.478,
+          "pValueRaw": 0,
+          "relPct": 10.6
+        },
+        "d4SkVsA0": {
+          "mean": 26.1521,
+          "sd": 2.1599,
+          "ci95Low": 25.5381,
+          "ci95High": 26.7661,
+          "tStat": 85.617,
+          "pValueRaw": 0,
+          "relPct": 11.464
+        }
+      },
+      "0.05": {
+        "rmseAvg": {
+          "mean": 167.8566,
+          "sd": 4.1629,
+          "ci95Low": 166.6732,
+          "ci95High": 169.0399
+        },
+        "rmse4Skills": {
+          "mean": 228.2294,
+          "sd": 3.256,
+          "ci95Low": 227.3039,
+          "ci95High": 229.155
+        },
+        "biasAvg": {
+          "mean": -16.4962,
+          "sd": 4.8366,
+          "ci95Low": -17.871,
+          "ci95High": -15.1213
+        },
+        "dAvgVsA0": {
+          "mean": 0.2901,
+          "sd": 0.1195,
+          "ci95Low": 0.2562,
+          "ci95High": 0.3241,
+          "tStat": 17.166,
+          "pValueRaw": 0,
+          "relPct": 0.173
+        },
+        "d4SkVsA0": {
+          "mean": 0.1029,
+          "sd": 0.1121,
+          "ci95Low": 0.071,
+          "ci95High": 0.1347,
+          "tStat": 6.491,
+          "pValueRaw": 8.583e-11,
+          "relPct": 0.045
+        }
+      },
+      "0.1": {
+        "rmseAvg": {
+          "mean": 168.2166,
+          "sd": 4.1643,
+          "ci95Low": 167.0328,
+          "ci95High": 169.4003
+        },
+        "rmse4Skills": {
+          "mean": 228.4742,
+          "sd": 3.2331,
+          "ci95Low": 227.5552,
+          "ci95High": 229.3932
+        },
+        "biasAvg": {
+          "mean": -18.7691,
+          "sd": 4.8427,
+          "ci95Low": -20.1456,
+          "ci95High": -17.3925
+        },
+        "dAvgVsA0": {
+          "mean": 0.6501,
+          "sd": 0.2385,
+          "ci95Low": 0.5823,
+          "ci95High": 0.7179,
+          "tStat": 19.274,
+          "pValueRaw": 0,
+          "relPct": 0.388
+        },
+        "d4SkVsA0": {
+          "mean": 0.3476,
+          "sd": 0.2244,
+          "ci95Low": 0.2838,
+          "ci95High": 0.4114,
+          "tStat": 10.953,
+          "pValueRaw": 0,
+          "relPct": 0.152
+        }
+      },
+      "0.2": {
+        "rmseAvg": {
+          "mean": 169.142,
+          "sd": 4.1735,
+          "ci95Low": 167.9557,
+          "ci95High": 170.3284
+        },
+        "rmse4Skills": {
+          "mean": 229.3813,
+          "sd": 3.1947,
+          "ci95Low": 228.4732,
+          "ci95High": 230.2895
+        },
+        "biasAvg": {
+          "mean": -23.3034,
+          "sd": 4.8599,
+          "ci95Low": -24.6849,
+          "ci95High": -21.922
+        },
+        "dAvgVsA0": {
+          "mean": 1.5756,
+          "sd": 0.4742,
+          "ci95Low": 1.4408,
+          "ci95High": 1.7104,
+          "tStat": 23.495,
+          "pValueRaw": 0,
+          "relPct": 0.94
+        },
+        "d4SkVsA0": {
+          "mean": 1.2548,
+          "sd": 0.4492,
+          "ci95Low": 1.1271,
+          "ci95High": 1.3825,
+          "tStat": 19.752,
+          "pValueRaw": 0,
+          "relPct": 0.55
+        }
+      },
+      "0.4": {
+        "rmseAvg": {
+          "mean": 171.7835,
+          "sd": 4.2162,
+          "ci95Low": 170.585,
+          "ci95High": 172.9819
+        },
+        "rmse4Skills": {
+          "mean": 232.8012,
+          "sd": 3.1512,
+          "ci95Low": 231.9055,
+          "ci95High": 233.697
+        },
+        "biasAvg": {
+          "mean": -32.3327,
+          "sd": 4.9143,
+          "ci95Low": -33.7296,
+          "ci95High": -30.9358
+        },
+        "dAvgVsA0": {
+          "mean": 4.217,
+          "sd": 0.9362,
+          "ci95Low": 3.9509,
+          "ci95High": 4.4831,
+          "tStat": 31.851,
+          "pValueRaw": 0,
+          "relPct": 2.517
+        },
+        "d4SkVsA0": {
+          "mean": 4.6747,
+          "sd": 0.8966,
+          "ci95Low": 4.4198,
+          "ci95High": 4.9295,
+          "tStat": 36.867,
+          "pValueRaw": 0,
+          "relPct": 2.049
+        }
+      }
+    },
+    "high_overlap_40": {
+      "0": {
+        "rmseAvg": {
+          "mean": 210.7736,
+          "sd": 5.3391,
+          "ci95Low": 209.2559,
+          "ci95High": 212.2913
+        },
+        "rmse4Skills": {
+          "mean": 274.6545,
+          "sd": 4.2952,
+          "ci95Low": 273.4336,
+          "ci95High": 275.8755
+        },
+        "biasAvg": {
+          "mean": -86.3318,
+          "sd": 5.3333,
+          "ci95Low": -87.8478,
+          "ci95High": -84.8157
+        },
+        "dAvgVsA0": {
+          "mean": 0,
+          "sd": 0,
+          "ci95Low": 0,
+          "ci95High": 0,
+          "tStat": 0,
+          "pValueRaw": 1,
+          "relPct": 0
+        },
+        "d4SkVsA0": {
+          "mean": 0,
+          "sd": 0,
+          "ci95Low": 0,
+          "ci95High": 0,
+          "tStat": 0,
+          "pValueRaw": 1,
+          "relPct": 0
+        }
+      },
+      "1": {
+        "rmseAvg": {
+          "mean": 223.2321,
+          "sd": 5.3368,
+          "ci95Low": 221.7151,
+          "ci95High": 224.7492
+        },
+        "rmse4Skills": {
+          "mean": 288.3379,
+          "sd": 4.205,
+          "ci95Low": 287.1426,
+          "ci95High": 289.5332
+        },
+        "biasAvg": {
+          "mean": -108.3165,
+          "sd": 5.2888,
+          "ci95Low": -109.8199,
+          "ci95High": -106.8131
+        },
+        "dAvgVsA0": {
+          "mean": 12.4585,
+          "sd": 1.0591,
+          "ci95Low": 12.1574,
+          "ci95High": 12.7596,
+          "tStat": 83.179,
+          "pValueRaw": 0,
+          "relPct": 5.911
+        },
+        "d4SkVsA0": {
+          "mean": 13.6834,
+          "sd": 1.188,
+          "ci95Low": 13.3457,
+          "ci95High": 14.0211,
+          "tStat": 81.445,
+          "pValueRaw": 0,
+          "relPct": 4.982
+        }
+      },
+      "0.05": {
+        "rmseAvg": {
+          "mean": 211.2063,
+          "sd": 5.3374,
+          "ci95Low": 209.6891,
+          "ci95High": 212.7235
+        },
+        "rmse4Skills": {
+          "mean": 274.8415,
+          "sd": 4.2868,
+          "ci95Low": 273.6229,
+          "ci95High": 276.06
+        },
+        "biasAvg": {
+          "mean": -87.4249,
+          "sd": 5.3248,
+          "ci95Low": -88.9385,
+          "ci95High": -85.9113
+        },
+        "dAvgVsA0": {
+          "mean": 0.4327,
+          "sd": 0.0527,
+          "ci95Low": 0.4177,
+          "ci95High": 0.4477,
+          "tStat": 58.058,
+          "pValueRaw": 0,
+          "relPct": 0.205
+        },
+        "d4SkVsA0": {
+          "mean": 0.187,
+          "sd": 0.054,
+          "ci95Low": 0.1716,
+          "ci95High": 0.2023,
+          "tStat": 24.487,
+          "pValueRaw": 0,
+          "relPct": 0.068
+        }
+      },
+      "0.1": {
+        "rmseAvg": {
+          "mean": 211.66,
+          "sd": 5.3358,
+          "ci95Low": 210.1433,
+          "ci95High": 213.1768
+        },
+        "rmse4Skills": {
+          "mean": 275.0832,
+          "sd": 4.2784,
+          "ci95Low": 273.867,
+          "ci95High": 276.2994
+        },
+        "biasAvg": {
+          "mean": -88.5182,
+          "sd": 5.3169,
+          "ci95Low": -90.0296,
+          "ci95High": -87.0068
+        },
+        "dAvgVsA0": {
+          "mean": 0.8864,
+          "sd": 0.1053,
+          "ci95Low": 0.8565,
+          "ci95High": 0.9164,
+          "tStat": 59.523,
+          "pValueRaw": 0,
+          "relPct": 0.421
+        },
+        "d4SkVsA0": {
+          "mean": 0.4287,
+          "sd": 0.1085,
+          "ci95Low": 0.3978,
+          "ci95High": 0.4595,
+          "tStat": 27.939,
+          "pValueRaw": 0,
+          "relPct": 0.156
+        }
+      },
+      "0.2": {
+        "rmseAvg": {
+          "mean": 212.6297,
+          "sd": 5.3329,
+          "ci95Low": 211.1138,
+          "ci95High": 214.1456
+        },
+        "rmse4Skills": {
+          "mean": 275.7295,
+          "sd": 4.2622,
+          "ci95Low": 274.5179,
+          "ci95High": 276.941
+        },
+        "biasAvg": {
+          "mean": -90.7057,
+          "sd": 5.3031,
+          "ci95Low": -92.2131,
+          "ci95High": -89.1982
+        },
+        "dAvgVsA0": {
+          "mean": 1.8561,
+          "sd": 0.2107,
+          "ci95Low": 1.7962,
+          "ci95High": 1.916,
+          "tStat": 62.291,
+          "pValueRaw": 0,
+          "relPct": 0.881
+        },
+        "d4SkVsA0": {
+          "mean": 1.075,
+          "sd": 0.219,
+          "ci95Low": 1.0127,
+          "ci95High": 1.1372,
+          "tStat": 34.71,
+          "pValueRaw": 0,
+          "relPct": 0.391
+        }
+      },
+      "0.4": {
+        "rmseAvg": {
+          "mean": 214.8135,
+          "sd": 5.3285,
+          "ci95Low": 213.2988,
+          "ci95High": 216.3282
+        },
+        "rmse4Skills": {
+          "mean": 277.6627,
+          "sd": 4.2329,
+          "ci95Low": 276.4595,
+          "ci95High": 278.866
+        },
+        "biasAvg": {
+          "mean": -95.0861,
+          "sd": 5.2834,
+          "ci95Low": -96.5879,
+          "ci95High": -93.5842
+        },
+        "dAvgVsA0": {
+          "mean": 4.0399,
+          "sd": 0.4219,
+          "ci95Low": 3.9199,
+          "ci95High": 4.1598,
+          "tStat": 67.709,
+          "pValueRaw": 0,
+          "relPct": 1.917
+        },
+        "d4SkVsA0": {
+          "mean": 3.0082,
+          "sd": 0.4468,
+          "ci95Low": 2.8812,
+          "ci95High": 3.1352,
+          "tStat": 47.608,
+          "pValueRaw": 0,
+          "relPct": 1.095
+        }
+      }
+    },
+    "fast_high_ability_clean": {
+      "0": {
+        "rmseAvg": {
+          "mean": 159.3385,
+          "sd": 3.3985,
+          "ci95Low": 158.3724,
+          "ci95High": 160.3045
+        },
+        "rmse4Skills": {
+          "mean": 226.7403,
+          "sd": 2.6685,
+          "ci95Low": 225.9817,
+          "ci95High": 227.4988
+        },
+        "biasAvg": {
+          "mean": -14.472,
+          "sd": 4.1889,
+          "ci95Low": -15.6627,
+          "ci95High": -13.2813
+        },
+        "dAvgVsA0": {
+          "mean": 0,
+          "sd": 0,
+          "ci95Low": 0,
+          "ci95High": 0,
+          "tStat": 0,
+          "pValueRaw": 1,
+          "relPct": 0
+        },
+        "d4SkVsA0": {
+          "mean": 0,
+          "sd": 0,
+          "ci95Low": 0,
+          "ci95High": 0,
+          "tStat": 0,
+          "pValueRaw": 1,
+          "relPct": 0
+        }
+      },
+      "1": {
+        "rmseAvg": {
+          "mean": 154.6175,
+          "sd": 3.2625,
+          "ci95Low": 153.6901,
+          "ci95High": 155.5448
+        },
+        "rmse4Skills": {
+          "mean": 223.12,
+          "sd": 2.6332,
+          "ci95Low": 222.3715,
+          "ci95High": 223.8685
+        },
+        "biasAvg": {
+          "mean": -10.6588,
+          "sd": 4.0904,
+          "ci95Low": -11.8215,
+          "ci95High": -9.4961
+        },
+        "dAvgVsA0": {
+          "mean": -4.721,
+          "sd": 0.807,
+          "ci95Low": -4.9504,
+          "ci95High": -4.4916,
+          "tStat": -41.366,
+          "pValueRaw": 0,
+          "relPct": -2.963
+        },
+        "d4SkVsA0": {
+          "mean": -3.6203,
+          "sd": 0.669,
+          "ci95Low": -3.8105,
+          "ci95High": -3.4301,
+          "tStat": -38.265,
+          "pValueRaw": 0,
+          "relPct": -1.597
+        }
+      },
+      "0.05": {
+        "rmseAvg": {
+          "mean": 159.0574,
+          "sd": 3.3845,
+          "ci95Low": 158.0954,
+          "ci95High": 160.0195
+        },
+        "rmse4Skills": {
+          "mean": 226.4935,
+          "sd": 2.6608,
+          "ci95Low": 225.7371,
+          "ci95High": 227.2498
+        },
+        "biasAvg": {
+          "mean": -14.2714,
+          "sd": 4.1818,
+          "ci95Low": -15.4601,
+          "ci95High": -13.0827
+        },
+        "dAvgVsA0": {
+          "mean": -0.281,
+          "sd": 0.0511,
+          "ci95Low": -0.2955,
+          "ci95High": -0.2665,
+          "tStat": -38.884,
+          "pValueRaw": 0,
+          "relPct": -0.176
+        },
+        "d4SkVsA0": {
+          "mean": -0.2468,
+          "sd": 0.0453,
+          "ci95Low": -0.2596,
+          "ci95High": -0.2339,
+          "tStat": -38.524,
+          "pValueRaw": 0,
+          "relPct": -0.109
+        }
+      },
+      "0.1": {
+        "rmseAvg": {
+          "mean": 158.7817,
+          "sd": 3.3716,
+          "ci95Low": 157.8233,
+          "ci95High": 159.7401
+        },
+        "rmse4Skills": {
+          "mean": 226.2544,
+          "sd": 2.6542,
+          "ci95Low": 225.5,
+          "ci95High": 227.0089
+        },
+        "biasAvg": {
+          "mean": -14.0719,
+          "sd": 4.1751,
+          "ci95Low": -15.2587,
+          "ci95High": -12.8851
+        },
+        "dAvgVsA0": {
+          "mean": -0.5568,
+          "sd": 0.1008,
+          "ci95Low": -0.5854,
+          "ci95High": -0.5281,
+          "tStat": -39.059,
+          "pValueRaw": 0,
+          "relPct": -0.349
+        },
+        "d4SkVsA0": {
+          "mean": -0.4858,
+          "sd": 0.089,
+          "ci95Low": -0.5111,
+          "ci95High": -0.4605,
+          "tStat": -38.597,
+          "pValueRaw": 0,
+          "relPct": -0.214
+        }
+      },
+      "0.2": {
+        "rmseAvg": {
+          "mean": 158.2456,
+          "sd": 3.3487,
+          "ci95Low": 157.2937,
+          "ci95High": 159.1975
+        },
+        "rmse4Skills": {
+          "mean": 225.7989,
+          "sd": 2.6435,
+          "ci95Low": 225.0475,
+          "ci95High": 226.5504
+        },
+        "biasAvg": {
+          "mean": -13.6764,
+          "sd": 4.1623,
+          "ci95Low": -14.8596,
+          "ci95High": -12.4932
+        },
+        "dAvgVsA0": {
+          "mean": -1.0928,
+          "sd": 0.1964,
+          "ci95Low": -1.1487,
+          "ci95High": -1.037,
+          "tStat": -39.345,
+          "pValueRaw": 0,
+          "relPct": -0.686
+        },
+        "d4SkVsA0": {
+          "mean": -0.9413,
+          "sd": 0.1721,
+          "ci95Low": -0.9903,
+          "ci95High": -0.8924,
+          "tStat": -38.675,
+          "pValueRaw": 0,
+          "relPct": -0.415
+        }
+      },
+      "0.4": {
+        "rmseAvg": {
+          "mean": 157.2325,
+          "sd": 3.3128,
+          "ci95Low": 156.2908,
+          "ci95High": 158.1742
+        },
+        "rmse4Skills": {
+          "mean": 224.9742,
+          "sd": 2.6309,
+          "ci95Low": 224.2264,
+          "ci95High": 225.7221
+        },
+        "biasAvg": {
+          "mean": -12.8985,
+          "sd": 4.1395,
+          "ci95Low": -14.0752,
+          "ci95High": -11.7218
+        },
+        "dAvgVsA0": {
+          "mean": -2.1059,
+          "sd": 0.3733,
+          "ci95Low": -2.212,
+          "ci95High": -1.9998,
+          "tStat": -39.89,
+          "pValueRaw": 0,
+          "relPct": -1.322
+        },
+        "d4SkVsA0": {
+          "mean": -1.766,
+          "sd": 0.3223,
+          "ci95Low": -1.8577,
+          "ci95High": -1.6744,
+          "tStat": -38.745,
+          "pValueRaw": 0,
+          "relPct": -0.779
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "tame-lite-rg-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reproducible simulation benchmark for robustness of multidimensional Elo (TAME-Lite) to rapid guessing in short English placement assessment.",
+  "scripts": {
+    "test": "tsx tests/unit_and_leakage_v5.ts",
+    "bench:v5": "tsx experiments/run_v5_suite.ts",
+    "bench:alpha": "tsx experiments/run_v6_alpha_sweep.ts",
+    "bench:k0": "tsx experiments/run_v7_k0_check.ts",
+    "figures": "python figures/generate_v5_figures.py"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}

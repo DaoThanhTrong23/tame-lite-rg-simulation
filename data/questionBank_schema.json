@@ -1,0 +1,602 @@
+[
+  {
+    "id": "q_a1_g01",
+    "cefr": "A1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 900
+  },
+  {
+    "id": "q_a1_g02",
+    "cefr": "A1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 950
+  },
+  {
+    "id": "q_a1_g03",
+    "cefr": "A1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 980
+  },
+  {
+    "id": "q_a1_g04",
+    "cefr": "A1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1000
+  },
+  {
+    "id": "q_a1_g05",
+    "cefr": "A1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 920
+  },
+  {
+    "id": "q_a1_v01",
+    "cefr": "A1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 940
+  },
+  {
+    "id": "q_a1_v02",
+    "cefr": "A1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 960
+  },
+  {
+    "id": "q_a1_v03",
+    "cefr": "A1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 980
+  },
+  {
+    "id": "q_a1_v04",
+    "cefr": "A1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 920
+  },
+  {
+    "id": "q_a1_v05",
+    "cefr": "A1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 900
+  },
+  {
+    "id": "q_a1_r01",
+    "cefr": "A1",
+    "skillCategory": "Reading",
+    "difficultyElo": 920
+  },
+  {
+    "id": "q_a1_r02",
+    "cefr": "A1",
+    "skillCategory": "Reading",
+    "difficultyElo": 960
+  },
+  {
+    "id": "q_a1_r03",
+    "cefr": "A1",
+    "skillCategory": "Reading",
+    "difficultyElo": 980
+  },
+  {
+    "id": "q_a1_r04",
+    "cefr": "A1",
+    "skillCategory": "Reading",
+    "difficultyElo": 940
+  },
+  {
+    "id": "q_a1_r05",
+    "cefr": "A1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1000
+  },
+  {
+    "id": "q_a1_l01",
+    "cefr": "A1",
+    "skillCategory": "Listening",
+    "difficultyElo": 920
+  },
+  {
+    "id": "q_a1_l02",
+    "cefr": "A1",
+    "skillCategory": "Listening",
+    "difficultyElo": 950
+  },
+  {
+    "id": "q_a1_l03",
+    "cefr": "A1",
+    "skillCategory": "Listening",
+    "difficultyElo": 980
+  },
+  {
+    "id": "q_a1_l04",
+    "cefr": "A1",
+    "skillCategory": "Listening",
+    "difficultyElo": 940
+  },
+  {
+    "id": "q_a1_l05",
+    "cefr": "A1",
+    "skillCategory": "Listening",
+    "difficultyElo": 990
+  },
+  {
+    "id": "q_a2_g01",
+    "cefr": "A2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1120
+  },
+  {
+    "id": "q_a2_g02",
+    "cefr": "A2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1150
+  },
+  {
+    "id": "q_a2_g03",
+    "cefr": "A2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1220
+  },
+  {
+    "id": "q_a2_g04",
+    "cefr": "A2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1260
+  },
+  {
+    "id": "q_a2_g05",
+    "cefr": "A2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1180
+  },
+  {
+    "id": "q_a2_v01",
+    "cefr": "A2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1200
+  },
+  {
+    "id": "q_a2_v02",
+    "cefr": "A2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1180
+  },
+  {
+    "id": "q_a2_v03",
+    "cefr": "A2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1220
+  },
+  {
+    "id": "q_a2_v04",
+    "cefr": "A2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1250
+  },
+  {
+    "id": "q_a2_v05",
+    "cefr": "A2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1210
+  },
+  {
+    "id": "q_a2_r01",
+    "cefr": "A2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1140
+  },
+  {
+    "id": "q_a2_r02",
+    "cefr": "A2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1120
+  },
+  {
+    "id": "q_a2_r03",
+    "cefr": "A2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1190
+  },
+  {
+    "id": "q_a2_r04",
+    "cefr": "A2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1230
+  },
+  {
+    "id": "q_a2_r05",
+    "cefr": "A2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1270
+  },
+  {
+    "id": "q_a2_l01",
+    "cefr": "A2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1150
+  },
+  {
+    "id": "q_a2_l02",
+    "cefr": "A2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1180
+  },
+  {
+    "id": "q_a2_l03",
+    "cefr": "A2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1220
+  },
+  {
+    "id": "q_a2_l04",
+    "cefr": "A2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1240
+  },
+  {
+    "id": "q_a2_l05",
+    "cefr": "A2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1190
+  },
+  {
+    "id": "q_b1_g01",
+    "cefr": "B1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1330
+  },
+  {
+    "id": "q_b1_g02",
+    "cefr": "B1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1350
+  },
+  {
+    "id": "q_b1_g03",
+    "cefr": "B1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1460
+  },
+  {
+    "id": "q_b1_g04",
+    "cefr": "B1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1440
+  },
+  {
+    "id": "q_b1_g05",
+    "cefr": "B1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1480
+  },
+  {
+    "id": "q_b1_v01",
+    "cefr": "B1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1380
+  },
+  {
+    "id": "q_b1_v02",
+    "cefr": "B1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1420
+  },
+  {
+    "id": "q_b1_v03",
+    "cefr": "B1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1370
+  },
+  {
+    "id": "q_b1_v04",
+    "cefr": "B1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1450
+  },
+  {
+    "id": "q_b1_v05",
+    "cefr": "B1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1360
+  },
+  {
+    "id": "q_b1_r01",
+    "cefr": "B1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1380
+  },
+  {
+    "id": "q_b1_r02",
+    "cefr": "B1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1430
+  },
+  {
+    "id": "q_b1_r03",
+    "cefr": "B1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1360
+  },
+  {
+    "id": "q_b1_r04",
+    "cefr": "B1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1410
+  },
+  {
+    "id": "q_b1_r05",
+    "cefr": "B1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1460
+  },
+  {
+    "id": "q_b1_l01",
+    "cefr": "B1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1350
+  },
+  {
+    "id": "q_b1_l02",
+    "cefr": "B1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1390
+  },
+  {
+    "id": "q_b1_l03",
+    "cefr": "B1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1340
+  },
+  {
+    "id": "q_b1_l04",
+    "cefr": "B1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1420
+  },
+  {
+    "id": "q_b1_l05",
+    "cefr": "B1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1470
+  },
+  {
+    "id": "q_b2_g01",
+    "cefr": "B2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1530
+  },
+  {
+    "id": "q_b2_g02",
+    "cefr": "B2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1610
+  },
+  {
+    "id": "q_b2_g03",
+    "cefr": "B2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1640
+  },
+  {
+    "id": "q_b2_g04",
+    "cefr": "B2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1680
+  },
+  {
+    "id": "q_b2_g05",
+    "cefr": "B2",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1580
+  },
+  {
+    "id": "q_b2_v01",
+    "cefr": "B2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1620
+  },
+  {
+    "id": "q_b2_v02",
+    "cefr": "B2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1540
+  },
+  {
+    "id": "q_b2_v03",
+    "cefr": "B2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1660
+  },
+  {
+    "id": "q_b2_v04",
+    "cefr": "B2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1590
+  },
+  {
+    "id": "q_b2_v05",
+    "cefr": "B2",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1650
+  },
+  {
+    "id": "q_b2_r01",
+    "cefr": "B2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1650
+  },
+  {
+    "id": "q_b2_r02",
+    "cefr": "B2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1590
+  },
+  {
+    "id": "q_b2_r03",
+    "cefr": "B2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1550
+  },
+  {
+    "id": "q_b2_r04",
+    "cefr": "B2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1620
+  },
+  {
+    "id": "q_b2_r05",
+    "cefr": "B2",
+    "skillCategory": "Reading",
+    "difficultyElo": 1670
+  },
+  {
+    "id": "q_b2_l01",
+    "cefr": "B2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1560
+  },
+  {
+    "id": "q_b2_l02",
+    "cefr": "B2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1610
+  },
+  {
+    "id": "q_b2_l03",
+    "cefr": "B2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1640
+  },
+  {
+    "id": "q_b2_l04",
+    "cefr": "B2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1580
+  },
+  {
+    "id": "q_b2_l05",
+    "cefr": "B2",
+    "skillCategory": "Listening",
+    "difficultyElo": 1670
+  },
+  {
+    "id": "q_c1_g01",
+    "cefr": "C1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1750
+  },
+  {
+    "id": "q_c1_g02",
+    "cefr": "C1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1790
+  },
+  {
+    "id": "q_c1_g03",
+    "cefr": "C1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1760
+  },
+  {
+    "id": "q_c1_g04",
+    "cefr": "C1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1720
+  },
+  {
+    "id": "q_c1_g05",
+    "cefr": "C1",
+    "skillCategory": "Grammar",
+    "difficultyElo": 1810
+  },
+  {
+    "id": "q_c1_v01",
+    "cefr": "C1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1840
+  },
+  {
+    "id": "q_c1_v02",
+    "cefr": "C1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1780
+  },
+  {
+    "id": "q_c1_v03",
+    "cefr": "C1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1800
+  },
+  {
+    "id": "q_c1_v04",
+    "cefr": "C1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1820
+  },
+  {
+    "id": "q_c1_v05",
+    "cefr": "C1",
+    "skillCategory": "Vocabulary",
+    "difficultyElo": 1860
+  },
+  {
+    "id": "q_c1_r01",
+    "cefr": "C1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1830
+  },
+  {
+    "id": "q_c1_r02",
+    "cefr": "C1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1860
+  },
+  {
+    "id": "q_c1_r03",
+    "cefr": "C1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1870
+  },
+  {
+    "id": "q_c1_r04",
+    "cefr": "C1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1820
+  },
+  {
+    "id": "q_c1_r05",
+    "cefr": "C1",
+    "skillCategory": "Reading",
+    "difficultyElo": 1850
+  },
+  {
+    "id": "q_c1_l01",
+    "cefr": "C1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1820
+  },
+  {
+    "id": "q_c1_l02",
+    "cefr": "C1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1850
+  },
+  {
+    "id": "q_c1_l03",
+    "cefr": "C1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1790
+  },
+  {
+    "id": "q_c1_l04",
+    "cefr": "C1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1870
+  },
+  {
+    "id": "q_c1_l05",
+    "cefr": "C1",
+    "skillCategory": "Listening",
+    "difficultyElo": 1840
+  }
+]

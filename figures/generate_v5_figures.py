@@ -187,14 +187,14 @@ def make_fig3():
     x = np.arange(len(profs))
     w = 0.20
     vars_spec = [
-        ("L1_010", "L1 (λ=0,10)", "#60A5FA"),
-        ("L1_025", "L1 (λ=0,25)", "#1B365D"),
-        ("L1_050", "L1 (λ=0,50)", "#C0392B"),
-        ("L2_obs", "L2_obs (từ L0 hiệu chuẩn)", "#16A34A"),
+        ("L1_010", "L1 (λ=0,10)", "#60A5FA", ""),
+        ("L1_025", "L1 (λ=0,25)", "#1B365D", "///"),
+        ("L1_050", "L1 (λ=0,50)", "#C0392B", "xxx"),
+        ("L2_obs", "L2_obs (từ L0 hiệu chuẩn)", "#16A34A", "..."),
     ]
-    for vi, (vk, vlbl, vcol) in enumerate(vars_spec):
+    for vi, (vk, vlbl, vcol, vhatch) in enumerate(vars_spec):
         vals = [float([r for r in e3_rg if r["profile"] == pk and r["variant"] == vk][0]["d4Sk_vs_L0"]) for pk, _ in profs]
-        ax2.bar(x + (vi - 1.5) * w, vals, width=w, color=vcol, edgecolor="#222222", linewidth=0.45, label=vlbl)
+        ax2.bar(x + (vi - 1.5) * w, vals, width=w, color=vcol, hatch=vhatch, edgecolor="#222222", linewidth=0.45, label=vlbl)
 
     ax2.axhline(0, color="#111111", linewidth=0.9)
     ax2.set_xticks(x)

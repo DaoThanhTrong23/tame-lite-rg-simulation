@@ -129,7 +129,7 @@ def build_rebuttal():
     )
     add_p(
         doc,
-        "Nhóm tác giả chân thành cảm ơn các góp ý chi tiết và xác đáng trong Thư phản biện VN_V6 (pbien_v6.docx). Tất cả 5 nhận xét chính (MC1–MC5), 4 điểm rà soát nhất quán trong bảng kiểm chứng của MC5, yêu cầu về gói tái lập mã nguồn và thể lệ hình thức HUIT (≤ 12 trang) đã được thực hiện đầy đủ trong bản thảo VN_V7.docx, bản ẩn danh VN_V7_Blind.docx, tài liệu bổ sung Phu_luc_bo_sung_MC4_V7.docx và kho Git tái lập độc lập.",
+        "Nhóm tác giả chân thành cảm ơn các góp ý chi tiết và xác đáng trong Thư phản biện VN_V6 (pbien_v6.docx). Tất cả 5 nhận xét chính (MC1–MC5), 4 điểm rà soát nhất quán trong bảng kiểm chứng của MC5, yêu cầu về gói tái lập mã nguồn và thể lệ hình thức HUIT (≤ 12 trang) đã được thực hiện đầy đủ trong bản thảo VN_V7.docx, bản ẩn danh VN_V7_Blind.docx, tài liệu bổ sung Phu_luc_bo_sung_MC4_V7.docx và gói mã nguồn tái lập độc lập.",
         size=9.8, align=WD_ALIGN_PARAGRAPH.JUSTIFY, before=2, after=6,
     )
 
@@ -141,8 +141,8 @@ def build_rebuttal():
         ],
         [
             "MC2\n(Đặc tả đầy đủ & gói tái lập thực tế)",
-            "(i) Đồng bộ và bổ sung đầy đủ đặc tả khớp 100% mã nguồn trong Bảng 1 và Mục 2.2: cơ chế sinh đáp án không RG (P_3PL theo a_j), chuẩn hóa z_b = (b_j − 1400)/400, sai lệch một phía max(0, (b_j − r_ik)/400), tốc độ cá nhân τ_i từ z_r = (r̄_i − 1280)/250, hồ sơ Spiky (hoán vị ngẫu nhiên [+220, +220, −220, −220] + N(0,40²) trên nền cắt cụt N(1280,210²)), 3 nhiễu E6 (+0,55 cho τ_i khi r̄_i ≥ 1400; b̃_j cộng N(0,120²); a_j ~ clip(exp(N(0,0,35²)),0,45,2,2)), quy tắc L1 có chặn một chiều, L2_obs với λ = 0,35 và chặn |Δr_l| ≤ |Δ_ij| (nêu rõ hạn chế khi chuyển sang cấu trúc tương quan chưa biết), quy tắc lượt hợp lệ của thiếu RT trong bao phủ và cửa sổ W; (ii) đóng gói kho Git tái lập độc lập (0 đường dẫn cứng, kèm questionBank_schema.json, v3_legacy/, package.json, 18/18 kiểm thử đơn vị PASS).",
-            "Mục 2.2, Bảng 1, Lời cảm ơn & Tuyên bố; kho Git research/ (README.md, package.json, tests/ 18/18 PASS)."
+            "(i) Đồng bộ và bổ sung đầy đủ đặc tả khớp 100% mã nguồn trong Bảng 1 và Mục 2.2: cơ chế sinh đáp án không RG (P_3PL theo a_j), chuẩn hóa z_b = (b_j − 1400)/400, sai lệch một phía max(0, (b_j − r_ik)/400), tốc độ cá nhân τ_i từ z_r = (r̄_i − 1280)/250, hồ sơ Spiky (hoán vị ngẫu nhiên [+220, +220, −220, −220] + N(0,40²) trên nền cắt cụt N(1280,210²)), 3 nhiễu E6 (+0,55 cho τ_i khi r̄_i ≥ 1400; b̃_j cộng N(0,120²); a_j ~ clip(exp(N(0,0,35²)),0,45,2,2)), quy tắc L1 có chặn một chiều, L2_obs với λ = 0,35 và chặn |Δr_l| ≤ |Δ_ij| (nêu rõ hạn chế khi chuyển sang cấu trúc tương quan chưa biết), quy tắc lượt hợp lệ của thiếu RT trong bao phủ và cửa sổ W; (ii) đóng gói bộ mã nguồn tái lập độc lập (0 đường dẫn cứng, kèm questionBank_schema.json, v3_legacy/, package.json, 18/18 kiểm thử đơn vị PASS).",
+            "Mục 2.2, Bảng 1, Lời cảm ơn & Tuyên bố; gói mã nguồn research/ (README.md, package.json, tests/ 18/18 PASS)."
         ],
         [
             "MC3\n(Phân biệt RMSE_avg vs RMSE_4Skills)",
